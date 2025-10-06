@@ -1,0 +1,94 @@
+body,
+h1,
+h4 {
+    margin: 0;
+    padding: 0;
+}
+
+.first-section-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    height: 60vh;
+    background-color: red;
+    gap: 24px;
+}
+
+.first-section-title-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.first-section-content-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+}
+
+.first-section-content-image {
+    width: 30%;
+    height: auto;
+    border-radius: 24px;
+}
+
+.first-section-content-text {
+    width: 40%;
+}
+
+.second-section-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    gap: 16px;
+    padding: 20px 0;
+}
+
+.second-section-card {
+    height: 350px;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid gray;
+    border-radius: 24px;
+}
+
+.second-section-card-image {
+    height: 80%;
+    width: auto;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    object-fit: cover;
+}
+
+.second-section-card-text {
+    margin: 0;
+    padding-left: 16px;
+    padding-top: 8px;
+}
+
+.third-section-link {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 0;
+}
+
+.link-button {
+    background-color: aqua;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.link-button:hover {
+    transform: scale(1.2);
+    transition: all 0.5s;
+    background-color: blue;
+    color: white;
+}
